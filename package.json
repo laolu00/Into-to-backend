@@ -1,0 +1,29 @@
+{
+  "name": "into-to-backend",
+  "version": "1.0.0",
+  "description": "A tutorial ",
+  "homepage": "https://github.com/laolu00/Into-to-backend#readme",
+  "bugs": {
+    "url": "https://github.com/laolu00/Into-to-backend/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/laolu00/Into-to-backend.git"
+  },
+  "license": "ISC",
+  "author": "olaolu",
+  "type": "module",
+  "main": "index.js",
+  "types": "module",
+  
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1",
+    "nodemon": "^3.1.14"
+  }
+}
